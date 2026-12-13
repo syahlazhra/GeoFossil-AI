@@ -1,0 +1,153 @@
+{
+  "class_names": [
+    "Ammonites",
+    "Belemnites",
+    "Corals",
+    "Crinoids",
+    "Fish fossils",
+    "Fossil teeth",
+    "Leaf fossils",
+    "Reptile fossils",
+    "Trilobites",
+    "Vertebra bones"
+  ],
+  "main_groups": [
+    "Invertebrata",
+    "Vertebrata",
+    "Tumbuhan"
+  ],
+  "kelompok_mapping": {
+    "Ammonites": "Invertebrata",
+    "Belemnites": "Invertebrata",
+    "Corals": "Invertebrata",
+    "Crinoids": "Invertebrata",
+    "Trilobites": "Invertebrata",
+    "Fish fossils": "Vertebrata",
+    "Vertebra bones": "Vertebrata",
+    "Fossil teeth": "Vertebrata",
+    "Reptile fossils": "Vertebrata",
+    "Leaf fossils": "Tumbuhan"
+  },
+  "paleontology_db": {
+    "Ammonites": {
+      "kelompok": "Invertebrata",
+      "filum": "Mollusca",
+      "kelas": "Cephalopoda",
+      "ordo": "Ammonitida",
+      "famili": "Ammonitidae (contoh representatif)",
+      "genus_kandidat": "Dactylioceras / Perisphinctes / Ammonites sp.",
+      "umur_geologi": "Devon Awal – Kapur Akhir (400 – 66 juta tahun lalu)",
+      "lingkungan_hidup": "Laut terbuka (pelagik / nektonik laut dangkal hingga dalam)",
+      "distribusi": "Kosmopolitan global (Eropa, Amerika Utara, Asia, termasuk Indonesia bagian timur)",
+      "morfologi_khas": "Cangkang planispiral melingkar simetris, bersekat (septa) dengan garis sutura kompleks dan rusuk (ribs) radial."
+    },
+    "Belemnites": {
+      "kelompok": "Invertebrata",
+      "filum": "Mollusca",
+      "kelas": "Cephalopoda",
+      "ordo": "Belemnitida",
+      "famili": "Belemnitidae",
+      "genus_kandidat": "Belemnites / Hibolites / Duvalia",
+      "umur_geologi": "Karbon Akhir – Kapur Akhir (300 – 66 juta tahun lalu)",
+      "lingkungan_hidup": "Laut terbuka (perenang aktif / nektonik)",
+      "distribusi": "Eropa, Asia, Australia, dan sedimen Mesozoikum Indonesia (Misool, Timor)",
+      "morfologi_khas": "Rostrum internal berbentuk silinder meruncing seperti peluru, struktur kalsit radial konsentris."
+    },
+    "Corals": {
+      "kelompok": "Invertebrata",
+      "filum": "Cnidaria",
+      "kelas": "Anthozoa",
+      "ordo": "Rugosa / Tabulata / Scleractinia",
+      "famili": "Faviidae / Zaphrentidae",
+      "genus_kandidat": "Favosites / Montlivaltia / Fungia",
+      "umur_geologi": "Ordovisium – Kuarter (485 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Laut dangkal hangat, jernih, zona fotik (terumbu)",
+      "distribusi": "Global di sabuk tropis-subtropis purba, melimpah di batugamping Indonesia",
+      "morfologi_khas": "Kerangka kalsium karbonat soliter atau kolonial dengan septa radial dan koralit berpori/bersekat."
+    },
+    "Crinoids": {
+      "kelompok": "Invertebrata",
+      "filum": "Echinodermata",
+      "kelas": "Crinoidea",
+      "ordo": "Articulata / Camerata",
+      "famili": "Encrinidae / Pentacrinitidae",
+      "genus_kandidat": "Encrinus / Pentacrinites",
+      "umur_geologi": "Ordovisium – Kuarter (485 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Dasar laut (bentonik sesil) pada paparan karbonat",
+      "distribusi": "Amerika Utara, Eropa, Asia Tenggara, Timor",
+      "morfologi_khas": "Tangkai beruas-ruas (columnals) berbentuk cakram atau bintang berlubang tengah, simetri pentaradial."
+    },
+    "Trilobites": {
+      "kelompok": "Invertebrata",
+      "filum": "Arthropoda",
+      "kelas": "Trilobita",
+      "ordo": "Phacopida / Ptychopariida / Asaphida",
+      "famili": "Phacopidae / Calymenidae",
+      "genus_kandidat": "Phacops / Calymene / Elrathia",
+      "umur_geologi": "Kambrium Awal – Permian Akhir (521 – 252 juta tahun lalu)",
+      "lingkungan_hidup": "Dasar laut (bentonik bergerak) dari paparan dangkal hingga lereng benua",
+      "distribusi": "Global (fosil indeks utama era Paleozoikum)",
+      "morfologi_khas": "Eksoskeleton kitin-kalsit terbagi menjadi tiga lobus longitudinal (aksial & dua pleural) serta tiga bagian tubuh (cephalon, thorax bersegmen, pygidium)."
+    },
+    "Fish fossils": {
+      "kelompok": "Vertebrata",
+      "filum": "Chordata",
+      "kelas": "Actinopterygii / Chondrichthyes",
+      "ordo": "Clupeiformes / Perciformes",
+      "famili": "Diplomystidae / Clupeidae",
+      "genus_kandidat": "Knightia / Diplomystus",
+      "umur_geologi": "Silur – Kuarter (430 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Perairan laut, estuari, dan danau air tawar",
+      "distribusi": "Global (formasi serpih/batulempung berbutir halus seperti Green River, Sumatra Tengah)",
+      "morfologi_khas": "Rangka aksial memanjang dengan tulang belakang bersegmen, rusuk halus, sirip berjari, dan bentuk tubuh hidrodinamis."
+    },
+    "Vertebra bones": {
+      "kelompok": "Vertebrata",
+      "filum": "Chordata",
+      "kelas": "Mammalia / Reptilia / Osteichthyes",
+      "ordo": "Cetacea / Proboscidea / Crocodilia",
+      "famili": "Elephantidae / Balaenopteridae",
+      "genus_kandidat": "Stegodon / Elephas / Cetotherium",
+      "umur_geologi": "Devon – Kuarter (400 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Darat (fluvial/lakustrin) atau laut tergantung takson",
+      "distribusi": "Global; melimpah di endapan Kuarter Jawa (Sangiran, Trinil, Ngandong)",
+      "morfologi_khas": "Ruas tulang belakang silindris (centrum) dengan tekstur tulang berpori (trabekular) dan tonjolan prosesus."
+    },
+    "Fossil teeth": {
+      "kelompok": "Vertebrata",
+      "filum": "Chordata",
+      "kelas": "Chondrichthyes / Mammalia / Reptilia",
+      "ordo": "Lamniformes / Proboscidea / Carnivora",
+      "famili": "Otodontidae / Lamnidae",
+      "genus_kandidat": "Otodus / Carcharocles / Stegodon",
+      "umur_geologi": "Devon – Kuarter (400 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Laut pelagik (hiu purba) atau ekosistem darat (mamalia/reptil)",
+      "distribusi": "Global pada sedimen marin Neogen dan endapan terestrial Kuarter",
+      "morfologi_khas": "Mahkota enamel padat mengkilap berbentuk segitiga bergerigi (hiu) atau bergelombang lofodont/bunodont (mamalia) dengan akar berpori."
+    },
+    "Reptile fossils": {
+      "kelompok": "Vertebrata",
+      "filum": "Chordata",
+      "kelas": "Reptilia",
+      "ordo": "Crocodilia / Testudines / Squamata / Ichthyosauria",
+      "famili": "Crocodylidae / Gavialidae",
+      "genus_kandidat": "Crocodylus / Gavialis / Ichthyosaurus",
+      "umur_geologi": "Karbon Akhir – Kuarter (315 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Rawa, sungai, pesisir, hingga laut Mesozoikum",
+      "distribusi": "Global; banyak ditemukan pada endapan Plio-Pleistosen Jawa dan Sulawesi",
+      "morfologi_khas": "Struktur tulang rahang, osteoderm berlubang (pitted), atau kerangka dengan tengkorak diapsid dan gigi kerucut."
+    },
+    "Leaf fossils": {
+      "kelompok": "Tumbuhan",
+      "filum": "Tracheophyta",
+      "kelas": "Magnoliopsida / Polypodiopsida",
+      "ordo": "Fagales / Sapindales / Filicales",
+      "famili": "Dipterocarpaceae / Fagaceae",
+      "genus_kandidat": "Dipterocarpus / Pecopteris / Glossopteris",
+      "umur_geologi": "Devon – Kuarter (400 juta tahun lalu – Resen)",
+      "lingkungan_hidup": "Hutan daratan, rawa gambut, dan dataran banjir (fluvial-lakustrin)",
+      "distribusi": "Global; melimpah di lapisan batubara dan tuf Sumatra, Kalimantan, dan Jawa",
+      "morfologi_khas": "Jejak kompresi/impresi lamina daun dengan ibu tulang daun (midrib) dan pola pertulangan menyirip/menjari."
+    }
+  }
+}

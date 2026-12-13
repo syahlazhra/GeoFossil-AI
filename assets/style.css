@@ -1,0 +1,13 @@
+.st-key-top_nav_header a {
+    padding: 0.65rem 1.45rem;
+    min-height: 2.85rem;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.st-key-top_nav_header a p,
+.st-key-top_nav_header a span {
+    font-size: 1.05rem;
+}
